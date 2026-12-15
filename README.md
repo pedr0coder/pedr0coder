@@ -1,22 +1,25 @@
-<h1 align="center">Hi 👋, I'm Pedro</h1>
-<h3 align="center">ADS student at UNISO | Web Development (HTML, CSS, JS, React) | Python | SQL</h3>
+## Pedro Cortez Missão
 
-- 🔭 I’m currently working on **Inclusa Vision**
+Desenvolvedor em formação, baseado em Itu/SP. Estudo Análise e Desenvolvimento de Sistemas na UNISO (Sorocaba), 4º semestre, e busco oportunidade de estágio ou júnior em desenvolvimento Full Stack — front-end ou back-end. No médio prazo, quero me especializar em back-end Java.
 
-- 🤝 I’m looking to collaborate on **Startup**
+Construo projetos próprios para sair da teoria: APIs REST, modelagem de banco relacional, autenticação e interfaces web. Meu projeto principal é o **Inclusa Vision**, de acessibilidade no transporte público para pessoas com deficiência visual: [inclusavision.com.br](https://inclusavision.com.br)
 
-- 👨‍💻 All of my projects are available at **Github**
+Contato: pedrocortezmissao@gmail.com · [LinkedIn](https://linkedin.com/in/pedro-cortez-ba2933270)
 
-- 💬 Ask me about **react**
+### Projeto em destaque — Inclusa Vision API
 
-- 📫 How to reach me **pedrocortezmissao@gmail.com**
+Back-end do Inclusa Vision em Node.js, Express e MySQL:
 
-- ⚡ Fun fact **Dedicated, hardworking and collaborative**
+- API REST com CRUD de linhas, paradas e favoritos, com paginação e filtros
+- Autenticação JWT com senha hasheada (bcrypt); leitura pública, escrita e favoritos com login
+- Banco MySQL modelado do zero — `usuarios`, `linhas`, `paradas`, `linha_parada`, `favoritos` — com chaves estrangeiras, índices e `ON DELETE CASCADE`
+- `schema.sql` e `seed.sql` com linhas e paradas reais de Sorocaba
+- Consultas SQL de exemplo em `docs/queries.sql`: itinerário, ranking de favoritos, tempo de viagem por linha
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pedro-cortez-ba2933270" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pedro-cortez-ba2933270" height="30" width="40" /></a>
-</p>
+### Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+- **Front-end:** TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML, CSS
+- **Back-end:** Node.js, Express, NestJS, APIs REST, Python, C#/.NET
+- **Banco de dados:** SQL, PostgreSQL, MySQL, Prisma, Supabase
+- **Mobile:** Flutter
+- **Ferramentas:** Git, GitHub, VS Code, Docker, CI/CD
