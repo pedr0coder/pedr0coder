@@ -2,7 +2,7 @@
 
 Desenvolvedor em formação, baseado em Itu/SP. Estudo Análise e Desenvolvimento de Sistemas na UNISO (Sorocaba), 4º semestre, e busco oportunidade de estágio ou júnior em desenvolvimento Full Stack - front-end ou back-end. No médio prazo, quero me especializar em back-end Java.
 
-Construo projetos próprios para sair da teoria: APIs REST, modelagem de banco relacional, autenticação e interfaces web. Meu projeto principal é o **Inclusa Vision**, de acessibilidade no transporte público para pessoas com deficiência visual: [inclusavision.com.br](https://inclusavision.com.br)
+Atualmente sou estagiário na Edutech21, onde desenvolvo de forma full stack o site de um evento com ingressos, cadastro em palestras e cadastro de expositores para a feira, usando React e TypeScript. Também construo projetos próprios para sair da teoria: APIs REST, modelagem de banco relacional, autenticação e interfaces web. Meu projeto principal é o **Inclusa Vision**, de acessibilidade no transporte público para pessoas com deficiência visual: [inclusavision.com.br](https://inclusavision.com.br)
 
 Contato: pedrocortezmissao@gmail.com · [LinkedIn](https://linkedin.com/in/pedro-cortez-ba2933270)
 
