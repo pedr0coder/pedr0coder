@@ -8,7 +8,7 @@ Contato: pedrocortezmissao@gmail.com · [LinkedIn](https://linkedin.com/in/pedro
 
 ### Projeto em destaque - Inclusa Vision API
 
-Back-end do Inclusa Vision em Node.js, Express e MySQL:
+Back-end do Inclusa Vision em Node.js, Express e MySQL: [github.com/pedr0coder/inclusa-vision-api](https://github.com/pedr0coder/inclusa-vision-api)
 
 - API REST com CRUD de linhas, paradas e favoritos, com paginação e filtros
 - Autenticação JWT com senha hasheada (bcrypt); leitura pública, escrita e favoritos com login
