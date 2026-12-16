@@ -17,12 +17,12 @@ Contato: pedrocortezmissao@gmail.com · [LinkedIn](https://linkedin.com/in/pedro
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-Front-end com TypeScript, React, Vite e Tailwind CSS. Back-end com Node.js, Express, APIs REST e autenticação JWT. Banco relacional com SQL e MySQL, modelagem, chaves estrangeiras e consultas. Em estudo para especialização futura: Java para back-end.
+Front-end com TypeScript, React, Vite e Tailwind CSS. Back-end com Node.js, Express, APIs REST e autenticação JWT. Banco relacional com SQL e MySQL, modelagem, chaves estrangeiras e consultas. Testes automatizados com o runner nativo do Node. Em estudo para especialização futura: Java para back-end.
 
 ### Projetos em destaque
 
 **[Inclusa Vision API](https://github.com/pedr0coder/inclusa-vision-api)**
-Back-end do Inclusa Vision em Node.js, Express e MySQL. CRUD de linhas, paradas e favoritos, com paginação e filtros, autenticação JWT com senha hasheada e banco modelado do zero, com `schema.sql`, `seed.sql` e consultas de exemplo em `docs/queries.sql`. Site do projeto: [inclusavision.com.br](https://inclusavision.com.br)
+Back-end do Inclusa Vision em Node.js, Express e MySQL. CRUD de linhas, paradas e favoritos, com paginação e filtros, autenticação JWT com senha hasheada e banco modelado do zero, com `schema.sql`, `seed.sql` e consultas de exemplo em `docs/queries.sql`. Suíte de testes automatizados com 16 testes cobrindo rotas, autenticação e favoritos, rodando com `npm test`. Site do projeto: [inclusavision.com.br](https://inclusavision.com.br)
 
 **[Edutech21 Festival](https://github.com/pedr0coder/Edutech21-Festival-Site)**
 Site de evento que desenvolvo como estagiário Full Stack: ingressos, palestras e feira de expositores, com React, TypeScript, Vite e Tailwind CSS. O código é privado por ser o site oficial da empresa, e o repositório mostra escopo, stack e protótipo.
