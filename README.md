@@ -28,4 +28,4 @@ Back-end do Inclusa Vision em Node.js, Express e MySQL. CRUD de linhas, paradas 
 Site de evento que desenvolvo como estagiário Full Stack: ingressos, palestras e feira de expositores, com React, TypeScript, Vite e Tailwind CSS. O código é privado por ser o site oficial da empresa, e o repositório mostra escopo, stack e protótipo.
 
 **Inclusa Vision, app e site**
-[Inclusa-Vision-APP](https://github.com/pedr0coder/Inclusa-Vision-APP) e [InclusaV2](https://github.com/pedr0coder/InclusaV2), a frente de acessibilidade do mesmo projeto, feita para ajudar pessoas com deficiência visual a usar o transporte público com autonomia.
+[Inclusa-Vision-APP](https://github.com/pedr0coder/Inclusa-Vision-APP) e [InclusaV2](https://github.com/pedr0coder/InclusaV2), a frente de acessibilidade do mesmo projeto, feita para ajudar pessoas com deficiência visual a usar o transporte público com autonomia. A demonstração no site já tem busca de lugares com autocomplete, destino por voz, localização real do navegador, rota em mapa com trecho a pé e simulação da viagem com avisos por voz em português, com dados de demonstração identificados na tela.
